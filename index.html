@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Smart Bank - by Javeria</title>
+<style>
+    body {
+        font-family: Arial;
+        background: #f0f2f5;
+        margin: 0;
+        padding: 0;
+    }
+    .header {
+        background: linear-gradient(90deg, #8e2de2, #4a00e0);
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+    .header h1 { margin: 0; }
+    .header p { margin: 5px 0 0; font-size: 14px; }
+
+    .container {
+        width: 90%;
+        max-width: 400px;
+        margin: 20px auto;
+        background: white;
+        border-radius: 15px;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .balance {
+        text-align: center;
+        background: #e8f0fe;
+        padding: 15px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+    }
+    .balance h2 { color: #4a00e0; margin: 5px 0; }
+
+    .btn {
+        width: 100%;
+        padding: 12px;
+        margin: 8px 0;
+        border: none;
+        border-radius: 8px;
+        background: #8e2de2;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    .btn:hover { background: #4a00e0; }
+
+    .ai-box {
+        background: #fff3cd;
+        border-left: 4px solid #ffc107;
+        padding: 10px;
+        margin: 15px 0;
+        border-radius: 5px;
+    }
+    .ai-box b { color: #856404; }
+
+    #chatbox {
+        border: 1px solid #ccc;
+        height: 120px;
+        overflow-y: scroll;
+        padding: 8px;
+        margin-top: 10px;
+        border-radius: 5px;
+        background: #fafafa;
+    }
+    #userInput {
+        width: 70%;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    #sendBtn {
+        width: 25%;
+        padding: 8px;
+        background: #28a745;
+    }
+    .footer {
+        text-align: center;
+        margin-top: 20px;
+        font-size: 12px;
+        color: gray;
+    }
+</style>
+</head>
+<body>
+
+<div class="header">
+    <h1>AI Smart Bank</h1>
+    <p>Welcome, Javeria 👋</p>
+</div>
+
+<div class="container">
+    <div class="balance">
+        <p>Your Current Balance</p>
+        <h2>Rs. 25,500</h2>
+    </div>
+
+    <button class="btn" onclick="alert('Send Money feature')">💸 Send Money</button>
+    <button class="btn" onclick="alert('Pay Bill feature')">🧾 Pay Bill</button>
+    <button class="btn" onclick="alert('Transaction History')">📜 History</button>
+
+    <!-- AI Feature 1 -->
+    <div class="ai-box">
+        <b>AI Insight:</b> Is mahine aapne Food par sabse zyada Rs. 8,500 kharch kiye. 10% bachat kar sakte hain! 
+    </div>
+
+    <!-- AI Feature 2 -->
+    <div class="ai-box">
+        <b>AI Fraud Alert:</b> ✅ All transactions are safe today.
+    </div>
+
+    <!-- AI Feature 3 - Chatbot -->
+    <h3>🤖 Ask AI Assistant</h3>
+    <div id="chatbox"></div>
+    <input type="text" id="userInput" placeholder="Type: balance, expense...">
+    <button id="sendBtn" class="btn" onclick="talkToAI()">Send</button>
+
+    <div class="footer">
+        Made with ❤️ by Javeria | Assignment 2026
+    </div>
+</div>
+
+<script>
+function talkToAI(){
+    let input = document.getElementById("
